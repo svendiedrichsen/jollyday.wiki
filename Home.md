@@ -1,4 +1,4 @@
-# Welcome to the Jollyday wiki!
+## Welcome to the Jollyday wiki!
 
 This API aims to solve the problem of determination of holidays. It is supposed to be used in any kind of environment which means independence from network or database connections.
 
