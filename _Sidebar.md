@@ -1,1 +1,1 @@
-Main page
+[Main page](https://github.com/svendiedrichsen/jollyday/wiki)
