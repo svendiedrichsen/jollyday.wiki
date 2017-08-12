@@ -1,8 +1,6 @@
-# Welcome to the Jollyday wiki!
+## Welcome to the Jollyday wiki!
 
-I decided to create this project and solve the holiday 'problem' generally after I had to implement some kind holiday aware code for the third software project in my career.
-
-The idea behind this is to have an independent API which can be used in any kind of environment. That means no network or database needed.
+This API aims to solve the problem of determination of holidays. It is supposed to be used in any kind of environment which means independence from network or database connections.
 
 There are two release branches which are based on different Java versions.
 
@@ -10,4 +8,12 @@ There are two release branches which are based on different Java versions.
 
 0.5.x - Java 8
 
-At any time you can provide your own XML file containing your own holiday rules.
+### Your help will be very much appreciated
+
+At any time you can have and use your own XML file containing your own holiday rules.
+
+The most important thing is the validation of the holiday XML data files. If you like you could look at your countries XML file and see if you can find a missing/wrong holiday rule. The smaller your country is the more important it would be to have your opinion on the XML data.
+
+If you would rather like to have the XML data file offline then you can download the jar file. It contains some XML configuration files named `Holidays_[country].xml` which contains the necessary information for determining holidays.
+
+For the very latest XML data please refer to the Github repository.
