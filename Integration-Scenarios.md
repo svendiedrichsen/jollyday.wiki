@@ -1,4 +1,3 @@
-### Integration scenarios
 Jollyday may be integrated with other open source frameworks to make use of holidays. Some integration examples are sketched out here.
 #### [Quartz Scheduler API](http://www.quartz-scheduler.org/)
 
