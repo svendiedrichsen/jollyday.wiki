@@ -10,4 +10,4 @@ There are two release branches which are based on different Java versions.
 
 0.5.x - Java 8
 
-At any time you can provide your own XML file containing your holiday rules.
+At any time you can provide your own XML file containing your own holiday rules.
